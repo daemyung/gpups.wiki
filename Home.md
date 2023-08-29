@@ -1,1 +1,1 @@
-Welcome to the gpups wiki!
+![header](https://capsule-render.vercel.app/api?type=waving&color=000000&height=300&section=header&fontColor=ffffff&text=🤗%20Welcome%20to%20Wiki!)
